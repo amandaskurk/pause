@@ -4,7 +4,7 @@ An iOS app that puts a moment between the urge to scroll and the scroll.
 
 <img src="media/pause.gif" alt="A phone playing through the Pause app screens" width="100%">
 
-Pause is in TestFlight beta. [Join here](https://pauseapp.us/beta).
+Pause is in TestFlight beta. [Ask for an invite](https://pauseapp.us).
 
 ## How a session works
 
